@@ -1,0 +1,1 @@
+CREATE INDEX idx_source_table_salary ON source_table(salary);
