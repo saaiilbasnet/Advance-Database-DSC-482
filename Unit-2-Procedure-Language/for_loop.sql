@@ -1,0 +1,8 @@
+DO $$
+BEGIN
+	FOR i IN 1..5 
+	LOOP
+		RAISE NOTICE '%', i;
+	END LOOP;
+END;
+$$;
