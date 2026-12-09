@@ -1,0 +1,7 @@
+DO $$
+DECLARE
+ x INTEGER := 10;
+BEGIN
+ RAISE NOTICE 'Value: %',x;
+END;
+$$;
