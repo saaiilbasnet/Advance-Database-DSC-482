@@ -1,0 +1,9 @@
+DO $$
+BEGIN
+	FOR i IN 1..10 
+	LOOP
+		CONTINUE WHEN i % 2 = 0;
+		RAISE NOTICE '%', i;
+	END LOOP;
+END;
+$$;

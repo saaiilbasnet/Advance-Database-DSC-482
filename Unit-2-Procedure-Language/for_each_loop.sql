@@ -1,0 +1,11 @@
+DO $$
+DECLARE
+	numbers INTEGER[] := ARRAY[10, 20, 30];
+	num INTEGER;
+BEGIN
+	FOREACH num IN ARRAY numbers
+	LOOP
+		RAISE NOTICE '%', num;
+	END LOOP;
+END;
+$$;
