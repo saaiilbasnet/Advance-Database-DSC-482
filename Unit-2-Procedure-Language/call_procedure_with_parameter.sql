@@ -1,0 +1,1 @@
+CALL update_salary(1, 85000);
