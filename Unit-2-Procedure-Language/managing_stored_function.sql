@@ -1,0 +1,14 @@
+CREATE OR REPLACE FUNCTION
+	calculate_bonus(salary NUMERIC)
+RETURNS NUMERIC
+LANGUAGE plpgsql
+AS $$
+BEGIN
+
+	RETURN SALARY * 0.15;
+END;
+$$;
+
+-- DROP FUNCTION 
+-- 	calculate_bonus(NUMERIC);
+
